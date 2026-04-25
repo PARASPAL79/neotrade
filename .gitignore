@@ -1,0 +1,44 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# IntelliJ/Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Keystore
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Sensitive files
+google-services.json
+*.pem
+*.key
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
